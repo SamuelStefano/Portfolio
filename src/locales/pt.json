@@ -288,7 +288,7 @@
     "greeting": "Olá! Eu sou o Samuel.",
     "bio1": "Desenvolvedor full-stack em Marialva (PR), trabalhando remoto. Comecei em suporte técnico, entrei na DevFellowship como freelancer no fim de 2023 e hoje trabalho em tempo integral na plataforma interna da empresa — React, TypeScript, Node.js, Supabase e PostgreSQL no dia a dia, com IA aplicada (agentes, MCP, Claude) como parte central do fluxo.",
     "bio2": "Na DevFellowship, construí o ecossistema completo de Module Federation — DFL Learn (super-app host), Reviews, Payments e o CI Revisor Bot com IA — além de 4 servidores MCP e do fluxo de receita em produção, de contratos a cobrança recorrente e NF-e. Criei o ITERA, plataforma de cursos com aula ao vivo síncrona e modo multijogador sobre Supabase Realtime, e o Deck, meu posto de comando para agentes de IA. Em hackathons: 1º lugar na trilha Base do ETH Latam 2025 (PIX On-Chain), 2º lugar na trilha Chainlink do Hackanation 2026 com o AltPay e 2º lugar na trilha Scroll do DevConnect ETH 2025 (TalentDAO).",
-    "bio3": "Estou no último ano de Análise e Desenvolvimento de Sistemas na UNINGÁ — me formo em dezembro de 2026. Se você gostou do que viu por aqui, me chama: estou aberto a propostas e sempre topo trocar ideia sobre produto, IA e games.",
+    "bio3": "Sou formado em Análise e Desenvolvimento de Sistemas pela UNINGÁ (dez/2026). Se você gostou do que viu por aqui, me chama: estou aberto a propostas e sempre topo trocar ideia sobre produto, IA e games.",
     "location": "Marialva, PR",
     "language": "Inglês B2",
     "schedule": "6:00 A.M - 18:00 P.M",
@@ -298,7 +298,7 @@
     "technologies": "Tecnologias",
     "linesOfCode": "Linhas de Código",
     "currentFocus": "Foco Atual",
-    "currentFocusDescription": "Último ano de ADS (formatura em dezembro de 2026), trabalhando em time de produto com IA aplicada e full-stack moderno — e de olho em games, meu interesse de longo prazo.",
+    "currentFocusDescription": "Formado em ADS (dezembro de 2026), trabalhando em time de produto com IA aplicada e full-stack moderno — e de olho em games, meu interesse de longo prazo.",
     "focusAreas": [
       "IA aplicada",
       "TypeScript",
@@ -320,7 +320,7 @@
       },
       "evolution": {
         "title": "Evolução Constante",
-        "description": "Cursando ADS e sempre buscando me especializar em novas tecnologias e frameworks, aprimorando minhas habilidades e conhecimentos."
+        "description": "Formado em ADS e sempre buscando me especializar em novas tecnologias e frameworks, aprimorando minhas habilidades e conhecimentos."
       }
     },
     "devfellowship": {
@@ -393,7 +393,7 @@
       "whatsappText": "Olá, Samuel! Vi seu portfólio e gostaria de conversar."
     },
     "pullRequests": "Pull requests mergeadas",
-    "education": "Análise e Desenvolvimento de Sistemas — UNINGÁ · formatura em dez/2026",
+    "education": "Análise e Desenvolvimento de Sistemas — UNINGÁ · formado em dez/2026",
     "journey": {
       "title": "Trajetória",
       "subtitle": "De suporte técnico a full-stack em três anos — com sala de aula e palco de hackathon no caminho."

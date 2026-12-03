@@ -288,7 +288,7 @@
     "greeting": "Hello! I'm Samuel.",
     "bio1": "Full-stack developer based in Marialva, Brazil, working remotely. I started in IT support, joined DevFellowship as a freelancer in late 2023 and now work full-time on the company's internal platform — React, TypeScript, Node.js, Supabase and PostgreSQL day to day, with applied AI (agents, MCP, Claude) at the core of the workflow.",
     "bio2": "At DevFellowship I built the complete Module Federation ecosystem — DFL Learn (super-app host), Reviews, Payments and the AI-powered CI Reviewer Bot — plus 4 MCP servers and the revenue pipeline running in production, from contracts to recurring billing and electronic invoicing. I created ITERA, a course platform with a synchronous live class and a multiplayer mode built on Supabase Realtime, and Deck, my command post for AI agents. In hackathons: 1st place in the Base track at ETH Latam 2025 (PIX On-Chain), 2nd place in the Chainlink track at Hackanation 2026 with AltPay and 2nd place in the Scroll track at DevConnect ETH 2025 (TalentDAO).",
-    "bio3": "I am in the final year of Systems Analysis and Development at UNINGÁ — graduating in December 2026. If you liked what you saw here, reach out: I am open to proposals and always up for a talk about product, AI and games.",
+    "bio3": "I hold a degree in Systems Analysis and Development from UNINGÁ (Dec 2026). If you liked what you saw here, reach out: I am open to proposals and always up for a talk about product, AI and games.",
     "location": "Marialva, PR",
     "language": "English B2",
     "schedule": "6:00 A.M - 18:00 P.M",
@@ -298,7 +298,7 @@
     "technologies": "Technologies",
     "linesOfCode": "Lines of Code",
     "currentFocus": "Current Focus",
-    "currentFocusDescription": "Final year of my degree (graduating December 2026), working on a product team with applied AI and modern full-stack — and with an eye on games, my long-term interest.",
+    "currentFocusDescription": "Recently graduated (December 2026), working on a product team with applied AI and modern full-stack — and with an eye on games, my long-term interest.",
     "focusAreas": [
       "Applied AI",
       "TypeScript",
@@ -320,7 +320,7 @@
       },
       "evolution": {
         "title": "Constant Evolution",
-        "description": "Studying ADS and always seeking to specialize in new technologies and frameworks, improving my skills and knowledge."
+        "description": "ADS graduate, always seeking to specialize in new technologies and frameworks, improving my skills and knowledge."
       }
     },
     "devfellowship": {
@@ -393,7 +393,7 @@
       "whatsappText": "Hi Samuel! I saw your portfolio and would like to talk."
     },
     "pullRequests": "Merged pull requests",
-    "education": "Systems Analysis and Development — UNINGÁ · graduating Dec 2026",
+    "education": "Systems Analysis and Development — UNINGÁ · graduated Dec 2026",
     "journey": {
       "title": "Journey",
       "subtitle": "From IT support to full-stack in three years — with a classroom and a hackathon stage along the way."
