@@ -624,10 +624,6 @@
       "gta6-detalhes": {
         "title": "GTA 6 tiene detalles que nadie nota",
         "summary": "Cada pelo y cada humo en GTA 6 es una decisión técnica. En software es igual: nadie ve el detalle cuando está, todos lo sienten cuando falta."
-      },
-      "gargalo-review": {
-        "title": "El cuello de botella ahora es el review",
-        "summary": "Los equipos con mucha IA mergean 98% más PRs y pasan 91% más tiempo revisando. Producir se volvió barato; verificar se volvió el cuello de botella."
       }
     }
   },

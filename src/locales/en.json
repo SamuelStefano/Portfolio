@@ -631,10 +631,6 @@
       "gta6-detalhes": {
         "title": "GTA 6 has details nobody notices",
         "summary": "Every strand of hair and every wisp of smoke in GTA 6 is a technical decision. Software works the same way: nobody sees the detail when it is there, everybody feels it when it is missing."
-      },
-      "gargalo-review": {
-        "title": "Review became the bottleneck",
-        "summary": "Teams heavy on AI merge 98% more PRs and spend 91% more time reviewing. Producing got cheap; verifying became the bottleneck."
       }
     }
   },

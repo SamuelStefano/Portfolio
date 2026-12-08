@@ -121,16 +121,6 @@ export const CONTENT_POSTS: ContentPost[] = [
     views: 1245,
     likes: 32,
   },
-  {
-    slug: 'gargalo-review',
-    ...reel('gargalo-review'),
-    account: 'tainanfidelis',
-    collaborators: ['devfellowship'],
-    publishedAt: '2026-09-16',
-    url: 'https://www.instagram.com/reel/DdXQ-1Dipgn/',
-    views: 655,
-    likes: 15,
-  },
 ];
 
 export const CONTENT_TOTAL_VIEWS = CONTENT_POSTS.reduce((sum, post) => sum + post.views, 0);

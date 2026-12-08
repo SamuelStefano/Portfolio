@@ -624,10 +624,6 @@
       "gta6-detalhes": {
         "title": "GTA 6 tem detalhes que ninguém nota",
         "summary": "Cada fio de pelo e cada fumaça no GTA 6 é uma decisão técnica. Em software é igual: ninguém vê o detalhe quando tem, todo mundo sente quando falta."
-      },
-      "gargalo-review": {
-        "title": "O gargalo virou o review",
-        "summary": "Times com muita IA mergeiam 98% mais PRs e gastam 91% mais tempo revisando. Produzir ficou barato; verificar virou o gargalo."
       }
     }
   },
