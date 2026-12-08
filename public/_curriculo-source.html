@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8" />
-<title>Samuel Stefano Teixeira do Carmo — Currículo</title>
+<title>Samuel Stefano Teixeira do Carmo — Engenheiro Full-Stack</title>
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; -webkit-print-color-adjust: exact; }
@@ -10,18 +10,17 @@
   body {
     font-family: 'Helvetica', 'Arial', sans-serif;
     color: #0f172a;
-    font-size: 10pt;
-    line-height: 1.5;
+    font-size: 9.5pt;
+    line-height: 1.38;
   }
 
-  /* ============== HEADER ============== */
   header.cv-header {
     background-color: #0f172a !important;
     color: #ffffff;
-    padding: 14mm 16mm 11mm 16mm;
+    padding: 7mm 13mm 5.5mm 13mm;
   }
   header h1 {
-    font-size: 24pt;
+    font-size: 20pt;
     font-weight: 700;
     line-height: 1.05;
     margin: 0 0 1.5mm 0;
@@ -32,182 +31,78 @@
     font-size: 10.5pt;
     color: #93c5fd;
     text-transform: uppercase;
-    letter-spacing: 2.5px;
+    letter-spacing: 2.2px;
     font-weight: 600;
-    margin: 0 0 5mm 0;
+    margin: 0 0 3mm 0;
   }
-  header .contact-row {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 1mm;
-  }
-  header .contact-row td {
+  header .contact {
     color: #cbd5e1;
-    font-size: 9pt;
-    padding: 0.8mm 0;
-    vertical-align: top;
+    font-size: 8.8pt;
+    line-height: 1.6;
   }
-  header .contact-row .ic {
-    color: #60a5fa;
-    font-weight: 700;
-    width: 18mm;
-    padding-right: 2mm;
-    text-transform: uppercase;
-    letter-spacing: 0.7px;
-    font-size: 8pt;
-  }
+  header .contact .sep { color: #475569; padding: 0 1.5mm; }
+  header .contact .lbl { color: #60a5fa; font-weight: 700; }
   header a { color: #cbd5e1; text-decoration: none; }
 
-  /* ============== BODY ============== */
-  main {
-    padding: 9mm 16mm 12mm 16mm;
-    background: #ffffff;
-  }
-  section { margin-bottom: 6mm; page-break-inside: avoid; }
+  main { padding: 4.5mm 13mm 2mm 13mm; background: #ffffff; }
+  section { margin-bottom: 2.2mm; }
+  h2 { page-break-after: avoid; }
   h2 {
-    font-size: 10.5pt;
+    font-size: 9.6pt;
     color: #0f172a;
     text-transform: uppercase;
     letter-spacing: 2px;
-    margin: 0 0 3mm 0;
+    margin: 0 0 1.7mm 0;
     font-weight: 800;
-    padding-bottom: 1.2mm;
+    padding-bottom: 1mm;
     border-bottom: 1.5px solid #1e40af;
   }
-  .summary {
-    font-size: 9.8pt;
-    color: #334155;
-    line-height: 1.6;
-    margin: 0;
-  }
+  .summary { font-size: 8.9pt; color: #334155; line-height: 1.42; margin: 0; }
 
-  /* ============== EXPERIENCIA ============== */
-  .job { margin-bottom: 5.5mm; page-break-inside: avoid; }
+  .job { margin-bottom: 2.4mm; page-break-inside: auto; }
   .job-head { width: 100%; border-collapse: collapse; }
-  .company {
-    font-size: 11.5pt;
-    font-weight: 700;
-    color: #0f172a;
-    line-height: 1.2;
-  }
-  .role-line {
-    font-size: 10pt;
-    color: #1e40af;
-    font-weight: 600;
-    margin: 0.3mm 0 0 0;
-  }
-  .period {
-    font-size: 9pt;
-    color: #475569;
-    font-weight: 600;
-    white-space: nowrap;
-    text-align: right;
-  }
+  .company { font-size: 11pt; font-weight: 700; color: #0f172a; line-height: 1.2; }
+  .role-line { font-size: 10pt; color: #1e40af; font-weight: 600; margin: 0.3mm 0 0 0; }
+  .context { font-size: 8.6pt; color: #64748b; font-style: italic; margin: 0.5mm 0 0 0; }
+  .period { font-size: 9pt; color: #475569; font-weight: 600; white-space: nowrap; text-align: right; }
   .current {
-    background-color: #10b981 !important;
-    color: #ffffff !important;
-    font-size: 6.8pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    padding: 0.5mm 1.8mm;
-    margin-left: 2mm;
-    letter-spacing: 0.6px;
-    border-radius: 1mm;
+    background-color: #10b981 !important; color: #ffffff !important;
+    font-size: 6.8pt; font-weight: 700; text-transform: uppercase;
+    padding: 0.5mm 1.8mm; margin-left: 2mm; letter-spacing: 0.6px; border-radius: 1mm;
   }
-  .job ul {
-    margin: 1.5mm 0 1.5mm 0;
-    padding-left: 4.5mm;
-    color: #334155;
-    font-size: 9.5pt;
-    line-height: 1.55;
-  }
-  .job ul li { margin-bottom: 0.7mm; }
+  .job ul { margin: 1mm 0 1mm 0; padding-left: 4.5mm; color: #334155; font-size: 8.75pt; line-height: 1.34; }
+  .job ul li { margin-bottom: 0.45mm; }
   .stack-line {
-    font-size: 8.6pt;
-    color: #475569;
-    margin-top: 1mm;
-    padding-top: 1.2mm;
-    border-top: 0.5px dotted #cbd5e1;
+    font-size: 8.5pt; color: #475569; margin-top: 1mm;
+    padding-top: 1.2mm; border-top: 0.5px dotted #cbd5e1;
   }
   .stack-line strong {
-    color: #1e40af;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-    font-size: 7.8pt;
+    color: #1e40af; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.6px; font-size: 7.8pt;
   }
 
-  /* ============== SKILLS ============== */
-  .skills-table {
-    width: 100%;
-    border-collapse: collapse;
-  }
-  .skills-table td {
-    padding: 1mm 0;
-    vertical-align: top;
-    font-size: 9.3pt;
-    color: #334155;
-  }
+  .skills-table { width: 100%; border-collapse: collapse; }
+  .skills-table td { padding: 0.35mm 0; vertical-align: top; font-size: 8.9pt; color: #334155; }
   .skills-table td.cat {
-    width: 38mm;
-    color: #0f172a;
-    font-weight: 700;
-    font-size: 9pt;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
+    width: 34mm; color: #0f172a; font-weight: 700; font-size: 8.8pt;
+    text-transform: uppercase; letter-spacing: 0.6px;
   }
 
-  /* ============== AWARDS / PROJECTS / EDU ============== */
-  .award-row {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 1.5mm;
-  }
+  .award-row { width: 100%; border-collapse: collapse; margin-bottom: 0.5mm; }
   .award-row td { padding: 0; vertical-align: baseline; }
-  .award-row .medal {
-    width: 7mm;
-    text-align: center;
-    font-size: 11pt;
-    font-weight: 800;
-    color: #f59e0b;
-    padding-right: 2mm;
-  }
+  .award-row .medal { width: 8mm; text-align: center; font-size: 10pt; font-weight: 800; color: #f59e0b; padding-right: 2mm; }
   .award-row .medal.silver { color: #94a3b8; }
   .award-row .medal.bronze { color: #b45309; }
-  .award-row .title {
-    font-weight: 700;
-    color: #0f172a;
-    font-size: 9.8pt;
-  }
-  .award-row .ctx {
-    color: #475569;
-    font-size: 9pt;
-    font-style: italic;
-  }
+  .award-row .title { font-weight: 700; color: #0f172a; font-size: 9.8pt; }
+  .award-row .ctx { color: #475569; font-size: 9pt; font-style: italic; }
 
-  .project { margin-bottom: 2.5mm; page-break-inside: avoid; }
-  .project .name {
-    font-weight: 700;
-    color: #0f172a;
-    font-size: 10pt;
-  }
-  .project .desc {
-    font-size: 9.2pt;
-    color: #475569;
-    line-height: 1.5;
-    margin: 0.4mm 0 0 0;
-  }
+  .project { margin-bottom: 1.2mm; page-break-inside: avoid; }
+  .project .name { font-weight: 700; color: #0f172a; font-size: 10pt; }
+  .project .link { font-size: 8.4pt; color: #1e40af; font-weight: 600; }
+  .project .desc { font-size: 8.5pt; color: #475569; line-height: 1.32; margin: 0.4mm 0 0 0; }
+  .project .tech { font-size: 8pt; color: #64748b; font-style: italic; margin-top: 0.3mm; }
 
-  .edu-row { width: 100%; border-collapse: collapse; }
-  .edu-row .school {
-    font-weight: 700;
-    color: #0f172a;
-    font-size: 10.5pt;
-  }
-  .edu-row .course { color: #475569; font-size: 9.5pt; margin-top: 0.3mm; }
-  .edu-row .period { text-align: right; font-size: 9pt; color: #475569; font-weight: 600; }
-
-  .langs { font-size: 9.8pt; color: #334155; }
+  .langs { font-size: 9.2pt; color: #334155; }
   .langs strong { color: #0f172a; font-weight: 700; }
 </style>
 </head>
@@ -215,89 +110,120 @@
 
 <header class="cv-header">
   <h1>Samuel Stefano Teixeira do Carmo</h1>
-  <div class="role">Desenvolvedor Full-Stack</div>
-  <table class="contact-row">
-    <tr>
-      <td class="ic">Local</td>
-      <td>Marialva — PR, Brasil</td>
-      <td class="ic" style="width: 16mm;">Email</td>
-      <td><a href="mailto:samuelstefanodocarmo@gmail.com">samuelstefanodocarmo@gmail.com</a></td>
-    </tr>
-    <tr>
-      <td class="ic">Telefone</td>
-      <td>(44) 9 9879-5387</td>
-      <td class="ic">Portfólio</td>
-      <td><a href="https://samuelstefano.dev">samuelstefano.dev</a></td>
-    </tr>
-    <tr>
-      <td class="ic">LinkedIn</td>
-      <td><a href="https://www.linkedin.com/in/samuel-stefano-425a29246/">linkedin.com/in/samuel-stefano</a></td>
-      <td class="ic">GitHub</td>
-      <td><a href="https://github.com/SamuelStefano">github.com/SamuelStefano</a></td>
-    </tr>
-  </table>
+  <div class="role">Engenheiro Full-Stack &nbsp;·&nbsp; IA Aplicada &nbsp;·&nbsp; Tech Lead</div>
+  <div class="contact">
+    <span class="lbl">E-mail</span> <a href="mailto:samuelstefanodocarmo@gmail.com">samuelstefanodocarmo@gmail.com</a>
+    <span class="sep">|</span>
+    <span class="lbl">Telefone</span> +55 44 99879-5387
+    <br />
+    <span class="lbl">Portfólio</span> <a href="https://samuelstefano.dev">samuelstefano.dev</a>
+    <span class="sep">|</span>
+    <span class="lbl">GitHub</span> <a href="https://github.com/SamuelStefano">github.com/SamuelStefano</a>
+    <span class="sep">|</span>
+    <span class="lbl">LinkedIn</span> <a href="https://www.linkedin.com/in/samuel-stefano-425a29246/">linkedin.com/in/samuel-stefano</a>
+    <br />
+    <span class="lbl">Local</span> Maringá — PR &nbsp;·&nbsp; 100% remoto &nbsp;·&nbsp; Disponibilidade imediata &nbsp;·&nbsp; CLT ou PJ (CNPJ ativo)
+  </div>
 </header>
 
 <main>
 
-  <!-- ========= RESUMO ========= -->
   <section>
-    <h2>Resumo Profissional</h2>
+    <h2>Resumo</h2>
     <p class="summary">
-      Desenvolvedor Full-Stack com 2+ anos de experiência atuando em
-      arquiteturas de micro-frontends, plataformas escaláveis e integrações com IA.
-      Especialista em TypeScript, React, Next.js, NestJS e Supabase, com vivência
-      sólida em ambientes Web3 e arquiteturas orientadas a produto. Histórico de
-      mentoria de desenvolvedores e participação em hackathons
-      internacionais premiados. Busco contribuir em equipes que valorizam autonomia,
-      qualidade técnica e velocidade de entrega.
+      Engenheiro full-stack com mais de 3 anos entregando TypeScript em produção de ponta a ponta, atualmente
+      tech lead da plataforma interna de desenvolvimento da DevFellowship — as ferramentas e o fluxo que o
+      time de 5 desenvolvedores usa para construir os softwares dos clientes. Especializado em <strong>IA
+      aplicada em produto</strong>: 4 servidores MCP em Node.js que dão a agentes LLM acesso tipado e
+      autenticado por JWT aos sistemas internos, code review por IA no CI e um harness próprio de agentes de
+      codificação. Atuação full-stack completa: Lesson Studio, plataforma de criação de vídeo com motor de
+      animação determinístico e renderização server-side; micro-frontends em Module Federation (6 aplicações
+      em produção); APIs em Node/NestJS; PostgreSQL com row-level security e operação em Docker Swarm. Mais de
+      1.000 pull requests integrados na organização e mais de 110 code reviews. Quatro prêmios em três hackathons Web3, incluindo 1º lugar no ETH LatAm 2025.
     </p>
   </section>
 
-  <!-- ========= EXPERIENCIA ========= -->
+  <section>
+    <h2>Competências Técnicas</h2>
+    <table class="skills-table">
+      <tr>
+        <td class="cat">Linguagens</td>
+        <td>TypeScript · JavaScript · SQL · Solidity</td>
+      </tr>
+      <tr>
+        <td class="cat">Front-end</td>
+        <td>React · Next.js · Vite · Module Federation / Micro-frontends · Zustand · TailwindCSS · Storybook</td>
+      </tr>
+      <tr>
+        <td class="cat">Back-end</td>
+        <td>Node.js · NestJS · APIs REST · Serverless / Edge Functions · JWT &amp; OAuth · Webhooks · Cron e jobs em background · Renderização de vídeo server-side (FFmpeg)</td>
+      </tr>
+      <tr>
+        <td class="cat">Dados</td>
+        <td>PostgreSQL · Supabase · Prisma · Row-Level Security · MySQL · MongoDB</td>
+      </tr>
+      <tr>
+        <td class="cat">Infraestrutura</td>
+        <td>Docker · Docker Swarm · Linux / VPS · Vercel · CI/CD (GitHub Actions) · AWS S3 · Observabilidade</td>
+      </tr>
+      <tr>
+        <td class="cat">Engenharia de IA</td>
+        <td>APIs Claude e OpenAI · Servidores MCP · Agentes LLM e tool use · Harnesses de agentes (hooks, skills, sub-agentes) · Execução de código em sandbox · Code review por IA no CI · Prompt engineering e avaliação</td>
+      </tr>
+      <tr>
+        <td class="cat">Web3</td>
+        <td>Solidity · ERC-20 / ERC-721 · Base · Scroll · Solana / Anchor · Chainlink CCIP e CRE · Wagmi/Viem</td>
+      </tr>
+      <tr>
+        <td class="cat">Práticas</td>
+        <td>Design de sistemas · Code review e mentoria · Testes (Playwright, Vitest) · Segurança de aplicações · Desenvolvimento orientado a especificação · Ágil</td>
+      </tr>
+    </table>
+  </section>
+
   <section>
     <h2>Experiência Profissional</h2>
 
     <div class="job">
       <table class="job-head"><tr>
         <td style="vertical-align: baseline;">
-          <div class="company">DevFellowship<span class="current">Atual</span></div>
-          <div class="role-line">Desenvolvedor Full-Stack</div>
+          <div class="company">Revera<span class="current">Atual</span></div>
+          <div class="role-line">Desenvolvedor Full-Stack com IA</div>
+          <div class="context">Braço B2B do grupo DevFellowship · Remoto</div>
         </td>
         <td style="vertical-align: baseline; text-align: right; white-space: nowrap;">
-          <span class="period">Novembro 2023 — Atual</span>
+          <span class="period">Fev 2026 — Atual</span>
         </td>
       </tr></table>
       <ul>
-        <li>Atuo no ecossistema de micro-frontends da DevFellowship, contribuindo com padrões técnicos, revisões de código e apoio aos demais desenvolvedores do time.</li>
-        <li>Arquitetei e desenvolvi o super-app DFL Learn (host com Module Federation) e os micro-apps Reviews, Payments (cobrança recorrente + NF-e), Flows (Kanban com regras de negócio) e CI Revisor Bot com IA.</li>
-        <li>Construí 4 MCP Servers em Node.js (Work, Learn, Payments, Plans) que integram agentes de IA ao ecossistema interno, com autenticação delegada via JWT e contratos tipados.</li>
-        <li>Implementei pipeline completo de cobrança B2B/B2C (contratos → cobrança → NF-e Spedy → PIX Woovi), em produção, com idempotência, recuperação automática e gates de soft-launch.</li>
-        <li>Introduzi processo de squad multi-agente como padrão de review e metodologia spec-driven (SDD) para features sensíveis a dinheiro e segurança.</li>
-        <li>Representei a empresa em hackathons internacionais Web3 com resultados premiados (ETH Latam 2025, DevConnect ETH 2025).</li>
+        <li>Construí o site comercial da Revera e cobri 32 componentes no Storybook com fixtures e estados de borda, com preview automático por PR no CI, além de rastreamento de cliques nos CTAs.</li>
       </ul>
       <div class="stack-line">
-        <strong>Stack:</strong> TypeScript · React · Next.js · Module Federation · Hono · Bun · NestJS · Supabase · PostgreSQL · Docker · Claude API · MCP Servers · n8n · GitHub Actions
+        <strong>Stack:</strong> TypeScript · React · Storybook · Claude Code · GitHub Actions · Cloudflare
       </div>
     </div>
 
     <div class="job">
       <table class="job-head"><tr>
         <td style="vertical-align: baseline;">
-          <div class="company">Instituto Educar+<span class="current">Atual</span></div>
-          <div class="role-line">Professor de Programação</div>
+          <div class="company">DevFellowship<span class="current">Atual</span></div>
+          <div class="role-line">Tech Lead — Plataforma Interna de Desenvolvimento</div>
+          <div class="context">Software house · Remoto · Freelancer desde nov 2023, dedicação integral desde fev 2026</div>
         </td>
         <td style="vertical-align: baseline; text-align: right; white-space: nowrap;">
-          <span class="period">Janeiro 2025 — Atual</span>
+          <span class="period">Nov 2023 — Atual</span>
         </td>
       </tr></table>
       <ul>
-        <li>Leciono lógica de programação, desenvolvimento web e boas práticas para turmas iniciantes em tecnologia no instituto profissionalizante.</li>
-        <li>Mentoro individualmente projetos finais — alunos chegaram a apresentar trabalhos em hackathons regionais.</li>
-        <li>Construí a trilha didática "do zero ao deploy" usando Vercel e Supabase como base prática, transformando alunos sem background técnico em desenvolvedores aptos a publicar produtos.</li>
+        <li>Lidero o fluxo interno de engenharia: o ecossistema de 6 aplicações em micro-frontends (host em Module Federation mais Learn, Reviews, Payments, Flows e um bot de code review por IA) que os desenvolvedores usam diariamente para entregar os softwares dos clientes. Defino os padrões seguidos pelo time de 5 desenvolvedores; mais de 1.000 PRs integrados e mais de 110 revisões de PRs de colegas.</li>
+        <li>Um dos dois engenheiros principais do Lesson Studio, plataforma de criação de aulas e vídeos curtos (mais de 240 PRs integrados no produto): projetei o motor de animação determinístico — keyframes, fórmulas e catálogo de mais de 30 efeitos — com paridade entre editor e render server-side, e corrigi na origem falhas de sincronia e de clipping de áudio no pipeline de exportação.</li>
+        <li>Construí 4 servidores MCP em Node.js que dão a agentes LLM acesso tipado e com escopo de permissão aos dados internos de trabalho, ensino, faturamento e planejamento via JWT delegado.</li>
+        <li>Coloquei code review por IA dentro do CI e criei um squad de review multiagente somado a um fluxo de desenvolvimento orientado a especificação, hoje padrão do time para features críticas de dinheiro e segurança — decisões de design passaram a ser escritas e questionadas antes da implementação.</li>
+        <li>Projetei e entreguei o pipeline de faturamento por onde a empresa recebe sua receita — contratos → cobrança recorrente → emissão de NF-e → recebimento via Pix — com dispatchers de cron idempotentes, recuperação automática de estados travados e liberação gradual que permitiu subir cada etapa sem downtime.</li>
+        <li>Implantei a gestão centralizada de segredos (Infisical) e sou responsável pela operação em produção: Docker Swarm em VPS, pipelines de GitHub Actions, row-level security no PostgreSQL e revisão de segurança das superfícies expostas a clientes.</li>
       </ul>
       <div class="stack-line">
-        <strong>Stack:</strong> JavaScript · HTML · CSS · Git &amp; GitHub · Vercel · Supabase
+        <strong>Stack:</strong> TypeScript · React · Next.js · Module Federation · Node.js · NestJS · Supabase · PostgreSQL · FFmpeg · Docker Swarm · API Claude · MCP · GitHub Actions
       </div>
     </div>
 
@@ -305,167 +231,118 @@
       <table class="job-head"><tr>
         <td style="vertical-align: baseline;">
           <div class="company">M&amp;M Informática</div>
-          <div class="role-line">Líder de Arquitetura &amp; Desenvolvimento de Projetos Internos</div>
+          <div class="role-line">Analista de Suporte Técnico <span style="color:#64748b; font-weight:500;">(CLT)</span></div>
+          <div class="context">Fornecedora de ERP e software para varejo · Híbrido</div>
         </td>
         <td style="vertical-align: baseline; text-align: right; white-space: nowrap;">
-          <span class="period">Dezembro 2024 — Fevereiro 2026</span>
+          <span class="period">Dez 2024 — Jan 2026</span>
         </td>
       </tr></table>
       <ul>
-        <li>Liderei a definição de arquitetura e a padronização da stack tecnológica (TypeScript / Next.js / NestJS) para os projetos internos da empresa.</li>
-        <li>Desenvolvi sistemas empresariais completos: módulos de vendas, notas fiscais (NF-e), PDV, gestão de etiquetas, aplicativos mobile e integrações fiscais.</li>
-        <li>Implementei bridges entre sistemas legados Delphi/Firebird e novas APIs REST, automatizando processos internos manuais e reduzindo retrabalho operacional.</li>
-        <li>Defini boas práticas de código, fluxo Git e organização de repositórios para o time de desenvolvimento.</li>
+        <li>Atendi os clientes de ERP da empresa, diagnosticando incidentes de sistema, banco de dados e operação de loja até a resolução.</li>
+        <li>Trabalhei diariamente sobre o banco Firebird do ERP, investigando dados e consultas para resolver os chamados, cobrindo emissão fiscal, PDV e modelagem de dados.</li>
       </ul>
       <div class="stack-line">
-        <strong>Stack:</strong> TypeScript · Next.js · NestJS · TailwindCSS · Firebird · Delphi · APIs REST · Arquitetura de Software
+        <strong>Stack:</strong> Suporte a ERP · Firebird · SQL · Diagnóstico de incidentes
       </div>
     </div>
 
     <div class="job">
       <table class="job-head"><tr>
         <td style="vertical-align: baseline;">
-          <div class="company">Prefeitura de Marialva</div>
-          <div class="role-line">Suporte Técnico</div>
+          <div class="company">Instituto Educar+<span class="current">Atual</span></div>
+          <div class="role-line">Instrutor de Programação <span style="color:#64748b; font-weight:500;">(meio-período, trabalho voluntário)</span></div>
+          <div class="context">Programa gratuito de formação em tecnologia para adolescentes de comunidades atendidas pelo instituto</div>
         </td>
         <td style="vertical-align: baseline; text-align: right; white-space: nowrap;">
-          <span class="period">Fevereiro 2024 — Dezembro 2024</span>
+          <span class="period">Jan 2025 — Atual</span>
         </td>
       </tr></table>
       <ul>
-        <li>Prestei suporte técnico de TI a múltiplos órgãos públicos do município, cobrindo redes, servidores, impressoras e estações de trabalho.</li>
-        <li>Realizei manutenção, configuração de sistemas operacionais e atendimento ao usuário final, garantindo a continuidade operacional da administração pública municipal.</li>
-        <li>Primeiro contato profissional com infraestrutura de TI corporativa em larga escala, desenvolvendo postura de atendimento e diagnóstico estruturado.</li>
+        <li>Ensino fundamentos de programação, desenvolvimento web e boas práticas de engenharia para turmas de alunos sem qualquer formação técnica prévia.</li>
+        <li>Criei um currículo de "do zero ao produto publicado" usando Vercel e Supabase; orientei projetos finais individualmente, com alunos apresentando seus trabalhos em hackathons regionais.</li>
       </ul>
-      <div class="stack-line">
-        <strong>Áreas:</strong> Redes · Servidores · Sistemas Operacionais · Suporte ao Usuário · Infraestrutura
-      </div>
+    </div>
+
+    <div class="job">
+      <table class="job-head"><tr>
+        <td style="vertical-align: baseline;">
+          <div class="company">Prefeitura Municipal de Marialva</div>
+          <div class="role-line">Estagiário de Suporte Técnico em TI</div>
+        </td>
+        <td style="vertical-align: baseline; text-align: right; white-space: nowrap;">
+          <span class="period">Fev 2024 — Dez 2024</span>
+        </td>
+      </tr></table>
+      <ul>
+        <li>Dei suporte a redes, servidores e estações de trabalho em diversas secretarias municipais, diagnosticando incidentes de ponta a ponta para usuários não técnicos.</li>
+      </ul>
     </div>
   </section>
 
-  <!-- ========= EDUCACAO ========= -->
   <section>
-    <h2>Formação Acadêmica</h2>
-    <table class="edu-row"><tr>
-      <td style="vertical-align: baseline;">
-        <div class="school">UNINGÁ — Centro Universitário Ingá</div>
-        <div class="course">Análise e Desenvolvimento de Sistemas</div>
-      </td>
-      <td style="vertical-align: baseline; white-space: nowrap;" class="period">2024 — 2026</td>
-    </tr></table>
-  </section>
+    <h2>Projetos Selecionados</h2>
+    <div class="project">
+      <span class="name">ITERA — Plataforma de cursos de programação com aula ao vivo e multijogador</span>
+      <span class="link">· iterahq.dev</span>
+      <div class="desc">Um dos dois engenheiros principais, em codesenvolvimento com o líder técnico da DevFellowship: player web e app iOS (Expo) publicado, API, servidor MCP de autoria e landing. Aula ao vivo e salas multijogador de até 15 pessoas sobre Supabase Realtime com RLS, com chat decidido pelo servidor, bots que digitam código e acompanhamento do código do colega ao vivo. Motor de medição de domínio (ECD) em TypeScript. Piloto com adolescentes do Instituto Educar+.</div>
+      <div class="tech">React · TypeScript · Vite · Expo · Supabase Realtime · RLS · Fastify · MCP · Zod · Stripe · Playwright · Vitest</div>
+    </div>
+    <div class="project">
+      <span class="name">MintWork — Camada de credenciais verificáveis de trabalho</span>
+      <span class="link">· finalista do UNICEF Venture Fund 2026</span>
+      <div class="desc">Protocolo que transforma entrega real de trabalho em credencial verificável, para jovens sem experiência formal comprovarem o que já fizeram. Atuação como <strong>engenheiro de protocolo e on-chain</strong>: 7 schemas EAS e 3 resolvers em Solidity, token ERC-721 não transferível e SDK de emissão/verificação, com PII off-chain e apenas hashes na cadeia. Selecionado entre os finalistas do UNICEF Venture Fund 2026 (edital de US$ 100 mil); núcleo do protocolo publicado em Apache-2.0.</div>
+      <div class="tech">Solidity · Foundry · EAS (Ethereum Attestation Service) · Base · Scroll · Wagmi/Viem · Node.js · PostgreSQL · IPFS</div>
+    </div>
 
-  <!-- ========= SKILLS ========= -->
-  <section>
-    <h2>Habilidades Técnicas</h2>
-    <table class="skills-table">
-      <tr>
-        <td class="cat">Linguagens</td>
-        <td>TypeScript · JavaScript · SQL · Rust · Solidity</td>
-      </tr>
-      <tr>
-        <td class="cat">Frontend</td>
-        <td>React · Next.js · Vite · Module Federation · Micro-frontends · TailwindCSS · Storybook</td>
-      </tr>
-      <tr>
-        <td class="cat">Backend</td>
-        <td>Node.js · NestJS · Hono · Bun · APIs REST · Edge Functions · JWT · RabbitMQ</td>
-      </tr>
-      <tr>
-        <td class="cat">Banco de Dados</td>
-        <td>PostgreSQL · Supabase · Prisma · MySQL · MongoDB · Firebird</td>
-      </tr>
-      <tr>
-        <td class="cat">DevOps &amp; Infra</td>
-        <td>Docker · Docker Swarm · Linux · VPS · Vercel · GitHub Actions · n8n</td>
-      </tr>
-      <tr>
-        <td class="cat">IA &amp; Agentes</td>
-        <td>Claude API · OpenAI · MCP Servers · AI Agents · Prompt Engineering · LLM Integration</td>
-      </tr>
-      <tr>
-        <td class="cat">Web3 &amp; Blockchain</td>
-        <td>Solidity · ERC-20 / ERC-721 · Base · Scroll · Solana · Anchor · Chainlink CCIP &amp; CRE · Foundry</td>
-      </tr>
-      <tr>
-        <td class="cat">Eng. de Software</td>
-        <td>Arquitetura · CI/CD · Testes (Playwright) · Code Review · Mentoria · Documentação · SDD</td>
-      </tr>
-    </table>
-  </section>
+    <div class="project">
+      <span class="name">Lesson Studio — Plataforma de criação de aulas e vídeos curtos</span>
+      <div class="desc">Editor web baseado em slides para produzir aulas e vídeos curtos: gravação no navegador, legendas e exportação em MP4 por renderização server-side. Motor de animação determinístico (animação como função pura do tempo, com keyframes, fórmulas e mais de 30 efeitos) com paridade entre editor e render, versão mobile e servidor MCP que permite a agentes de IA criar, animar e exportar vídeos.</div>
+      <div class="tech">React · TypeScript · Vite · Zustand · Supabase · FFmpeg · Chromium headless · MCP · Playwright · Vitest</div>
+    </div>
 
-  <!-- ========= IDIOMAS ========= -->
-  <section>
-    <h2>Idiomas</h2>
-    <div class="langs">
-      <strong>Português</strong> — Nativo &nbsp;&nbsp;·&nbsp;&nbsp;
-      <strong>Inglês</strong> — B2 Intermediário Avançado
+    <div class="project">
+      <span class="name">DFL Learn — Super-app em micro-frontends</span>
+      <div class="desc">Host em Module Federation que unifica cursos de LMS, Kanban de projetos, faturamento, reuniões, um CMDB e um chat com IA numa só superfície — micro-apps com deploy independente atrás de um shell único, em produção em toda a organização.</div>
+      <div class="tech">Next.js · NestJS · Module Federation · Supabase · Prisma · TailwindCSS</div>
+    </div>
+
+
+    <div class="project">
+      <span class="name">Deck — Painel de controle para agentes de IA</span>
+      <span class="link">· github.com/SamuelStefano/cockpit</span>
+      <div class="desc">Harness para agentes de codificação com IA: terminais ao vivo por WebSocket, memória persistente, skills e fila de prompts durável que sobrevive a reinícios.</div>
+      <div class="tech">React · TypeScript · Node.js · WebSockets · tmux · Supabase</div>
     </div>
   </section>
 
-  <!-- ========= AWARDS ========= -->
   <section>
-    <h2>Prêmios &amp; Reconhecimentos</h2>
+    <h2>Premiações</h2>
     <table class="award-row"><tr>
       <td class="medal">1º</td>
-      <td><span class="title">PIX On-Chain</span> &nbsp;<span class="ctx">— Trilha Base · ETH Latam 2025 (Hackathon Web3 Internacional)</span></td>
+      <td><span class="title">PIX On-Chain</span> &nbsp;<span class="ctx">— trilha Base · ETH LatAm 2025 (hackathon Web3 internacional)</span></td>
     </tr></table>
     <table class="award-row"><tr>
       <td class="medal silver">2º</td>
-      <td><span class="title">Hackanation 2026</span> &nbsp;<span class="ctx">— Hackathon Web3 / RWA · TokenNation, São Paulo</span></td>
+      <td><span class="title">Uber Money</span> &nbsp;<span class="ctx">— Hackanation 2026 · trilha Chainlink · TokenNation, São Paulo</span></td>
     </tr></table>
     <table class="award-row"><tr>
       <td class="medal silver">2º</td>
-      <td><span class="title">TalentDAO</span> &nbsp;<span class="ctx">— Trilha Scroll · DevConnect ETH 2025</span></td>
+      <td><span class="title">TalentDAO</span> &nbsp;<span class="ctx">— trilha Scroll · DevConnect ETH 2025</span></td>
     </tr></table>
     <table class="award-row"><tr>
       <td class="medal bronze">4º</td>
-      <td><span class="title">GreenLoop</span> &nbsp;<span class="ctx">— Trilha Base · ETH Latam 2025</span></td>
+      <td><span class="title">GreenLoop</span> &nbsp;<span class="ctx">— trilha Base · ETH LatAm 2025</span></td>
     </tr></table>
   </section>
 
-  <!-- ========= PROJETOS ========= -->
   <section>
-    <h2>Projetos Selecionados</h2>
-    <p style="font-size:8.8pt; color:#64748b; margin: 0 0 2mm 0; font-style: italic;">
-      Portfólio completo com imagens, demonstrações e contexto em
-      <strong style="color:#1e40af;">samuelstefano.dev</strong>.
-    </p>
-
-    <div class="project">
-      <span class="name">DFL Learn (Codelibrary) — Super-app educacional</span>
-      <div class="desc">Plataforma principal da DevFellowship e host do ecossistema Module Federation. Centraliza cursos LMS, Kanban de projetos, pagamentos, reuniões, CMDB e AI Chat em uma única interface. Arquitetura modular escalável, em produção atendendo a comunidade interna.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">Next.js · NestJS · Module Federation · Supabase · Prisma · TailwindCSS</div>
+    <h2>Formação &amp; Idiomas</h2>
+    <div style="font-size:9.2pt; color:#334155;">
+      <strong style="color:#0f172a;">UNINGÁ — Centro Universitário Ingá</strong> · Tecnólogo em Análise e Desenvolvimento de Sistemas · 2024 — 2026 <span style="color:#64748b;">(concluído)</span>
     </div>
-
-    <div class="project">
-      <span class="name">MintWork — Plataforma Web3 de Trabalho por Entregas</span>
-      <div class="desc">Pagamento on-chain para empresas que contratam desenvolvimento por entregas. Cliente conecta wallet, contrato bloqueia fundos USDC; quando a entrega é aprovada, cliente recebe NFT de comprovante e desenvolvedor recebe USDC instantaneamente. Implementado em Scroll e Base após mudança de escopo do Lemon Cash.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">Solidity · Scroll · Base · USDC · ERC-721 · Next.js · Wagmi/Viem</div>
-    </div>
-
-    <div class="project">
-      <span class="name">Uber Money — Crédito On-Chain via Chainlink</span>
-      <div class="desc">Decisão de crédito off-chain via Chainlink CRE com escrita on-chain via CCIP (Ethereum Sepolia → Solana). Programa Anchor em Rust com fallback de raw transactions, Ed25519 attestation pattern e integração com Mercado Bitcoin para faucet determinístico.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">Solana · Anchor · Rust · Chainlink CCIP / CRE · Ethereum</div>
-    </div>
-
-    <div class="project">
-      <span class="name">DFL Revenue — Cobrança Recorrente B2B/B2C</span>
-      <div class="desc">Pipeline completo de cobrança em produção: contratos → cobranças → NF-e (Spedy) → PIX (Woovi). Cron dispatcher e sweeper com idempotência, recuperação automática de strand, integração com Autentique para assinaturas e gates de soft-launch para deploy seguro.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">Supabase · Edge Functions · PostgreSQL · Woovi · Spedy · Autentique</div>
-    </div>
-
-    <div class="project">
-      <span class="name">Skill Evals — Plataforma de Desafios de Código</span>
-      <div class="desc">Plataforma estilo LeetCode/HackerRank idealizada e construída do zero. Execução isolada via Judge0 em VPS, frontend Next.js, backend NestJS, autenticação, segurança e infraestrutura Docker completa.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">Next.js · NestJS · Judge0 · Docker · VPS · PostgreSQL</div>
-    </div>
-
-    <div class="project">
-      <span class="name">Deck (Cockpit) — Comando pessoal para agentes de IA</span>
-      <div class="desc">App web pessoal que une chat com agentes, terminais ao vivo via tmux, memória persistente, skills, custos de tokens e administração do host numa única interface. Criado do zero, com fila persistente de prompts, espera por tokens e auto-resolução de modelos.</div>
-      <div class="tech" style="font-size:8pt; color:#64748b; font-style:italic; margin-top:0.3mm;">React · TypeScript · Node.js · WebSockets · tmux · Supabase</div>
+    <div class="langs" style="margin-top:1.2mm;">
+      <strong>Português</strong> — nativo &nbsp;·&nbsp; <strong>Inglês</strong> — intermediário avançado (B2).
     </div>
   </section>
 
