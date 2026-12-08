@@ -424,6 +424,7 @@
     }
   },
   "footer": {
+    "role": "Desenvolvedor full stack",
     "description": "Desenvolvedor Full-Stack · IA aplicada. Aberto a propostas de vagas remotas (CLT ou PJ).",
     "quickLinks": "Links Rápidos",
     "social": "Redes Sociais",

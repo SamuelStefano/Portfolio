@@ -46,9 +46,9 @@ export const Footer = ({ onOpenGame }: FooterProps) => {
               />
               <div>
                 <Heading level={2} className="text-2xl sm:text-3xl tracking-tight text-foreground">
-                  {t('footer.contact')}
+                  Samuel Stefano
                 </Heading>
-                <p className="text-sm font-medium text-muted-foreground">Samuel Stefano</p>
+                <p className="text-sm font-medium text-muted-foreground">{t('footer.role')}</p>
               </div>
             </div>
             <Text className="mb-4 max-w-md text-sm sm:text-base text-muted-foreground">{t('footer.description')}</Text>
